@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|c:\\users\\vikas\\source\\repos\\assessment\\monitoringstationapi\\monitoringstationapi\\service\\databaseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|solutionrelative:monitoringstationapi\\service\\databaseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|c:\\users\\vikas\\source\\repos\\assessment\\monitoringstationapi\\monitoringstationapi\\model\\sensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|solutionrelative:monitoringstationapi\\model\\sensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|c:\\users\\vikas\\source\\repos\\assessment\\monitoringstationapi\\monitoringstationapi\\model\\sensorthreshold.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|solutionrelative:monitoringstationapi\\model\\sensorthreshold.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|c:\\users\\vikas\\source\\repos\\assessment\\monitoringstationapi\\monitoringstationapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|solutionrelative:monitoringstationapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|c:\\users\\vikas\\source\\repos\\assessment\\monitoringstationapi\\monitoringstationapi\\service\\warningmessageclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|solutionrelative:monitoringstationapi\\service\\warningmessageclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|c:\\users\\vikas\\source\\repos\\assessment\\monitoringstationapi\\monitoringstationapi\\database\\sensordb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|solutionrelative:monitoringstationapi\\database\\sensordb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|c:\\users\\vikas\\source\\repos\\assessment\\monitoringstationapi\\monitoringstationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0A8096-A2F9-4195-997B-01278B01B89F}|MonitoringStationAPI\\MonitoringStationAPI.csproj|solutionrelative:monitoringstationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseServices.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Service\\DatabaseServices.cs",
+              "RelativeDocumentMoniker": "MonitoringStationAPI\\Service\\DatabaseServices.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Service\\DatabaseServices.cs",
+              "RelativeToolTip": "MonitoringStationAPI\\Service\\DatabaseServices.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T09:44:34.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WarningMessageClass.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Service\\WarningMessageClass.cs",
+              "RelativeDocumentMoniker": "MonitoringStationAPI\\Service\\WarningMessageClass.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Service\\WarningMessageClass.cs",
+              "RelativeToolTip": "MonitoringStationAPI\\Service\\WarningMessageClass.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAYAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T08:57:32.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SensorThreshold.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Model\\SensorThreshold.cs",
+              "RelativeDocumentMoniker": "MonitoringStationAPI\\Model\\SensorThreshold.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Model\\SensorThreshold.cs",
+              "RelativeToolTip": "MonitoringStationAPI\\Model\\SensorThreshold.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T08:30:57.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sensor.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Model\\Sensor.cs",
+              "RelativeDocumentMoniker": "MonitoringStationAPI\\Model\\Sensor.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Model\\Sensor.cs",
+              "RelativeToolTip": "MonitoringStationAPI\\Model\\Sensor.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T08:18:47.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SensorDb.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Database\\SensorDb.cs",
+              "RelativeDocumentMoniker": "MonitoringStationAPI\\Database\\SensorDb.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Database\\SensorDb.cs",
+              "RelativeToolTip": "MonitoringStationAPI\\Database\\SensorDb.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T08:14:53.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "MonitoringStationAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "MonitoringStationAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAiwBsAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T07:57:23.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Program.cs",
+              "RelativeDocumentMoniker": "MonitoringStationAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\MonitoringStationAPI\\MonitoringStationAPI\\Program.cs",
+              "RelativeToolTip": "MonitoringStationAPI\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T08:12:06.697Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

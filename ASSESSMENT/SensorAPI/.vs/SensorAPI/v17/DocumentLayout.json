@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\SensorAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD02D52D-B6CC-488F-BEB7-7A7E1CCFEBF5}|SensorAPI\\SensorAPI.csproj|c:\\users\\vikas\\source\\repos\\assessment\\sensorapi\\sensorapi\\service\\systemticker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD02D52D-B6CC-488F-BEB7-7A7E1CCFEBF5}|SensorAPI\\SensorAPI.csproj|solutionrelative:sensorapi\\service\\systemticker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD02D52D-B6CC-488F-BEB7-7A7E1CCFEBF5}|SensorAPI\\SensorAPI.csproj|c:\\users\\vikas\\source\\repos\\assessment\\sensorapi\\sensorapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD02D52D-B6CC-488F-BEB7-7A7E1CCFEBF5}|SensorAPI\\SensorAPI.csproj|solutionrelative:sensorapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\SensorAPI\\SensorAPI\\Program.cs",
+              "RelativeDocumentMoniker": "SensorAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\SensorAPI\\SensorAPI\\Program.cs",
+              "RelativeToolTip": "SensorAPI\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T07:48:00Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SystemTicker.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\SensorAPI\\SensorAPI\\Service\\SystemTicker.cs",
+              "RelativeDocumentMoniker": "SensorAPI\\Service\\SystemTicker.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\ASSESSMENT\\SensorAPI\\SensorAPI\\Service\\SystemTicker.cs",
+              "RelativeToolTip": "SensorAPI\\Service\\SystemTicker.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAgwDEAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T02:18:55.271Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

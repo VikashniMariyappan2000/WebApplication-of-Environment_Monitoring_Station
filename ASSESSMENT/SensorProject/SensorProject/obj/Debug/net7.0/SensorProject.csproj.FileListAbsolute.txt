@@ -1,0 +1,11 @@
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\bin\Debug\net7.0\SensorProject.deps.json
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\bin\Debug\net7.0\SensorProject.dll
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\bin\Debug\net7.0\SensorProject.pdb
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\obj\Debug\net7.0\SensorProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\obj\Debug\net7.0\SensorProject.AssemblyInfoInputs.cache
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\obj\Debug\net7.0\SensorProject.AssemblyInfo.cs
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\obj\Debug\net7.0\SensorProject.csproj.CoreCompileInputs.cache
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\obj\Debug\net7.0\SensorProject.dll
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\obj\Debug\net7.0\refint\SensorProject.dll
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\obj\Debug\net7.0\SensorProject.pdb
+C:\Users\vikas\source\repos\ASSESSMENT\SensorProject\SensorProject\obj\Debug\net7.0\ref\SensorProject.dll
